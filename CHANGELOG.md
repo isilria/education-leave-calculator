@@ -2,6 +2,26 @@
 
 GitHub 릴리스에서 모은 내용입니다. 실행 파일과 소스 ZIP은 각 릴리스에 첨부돼 있습니다.
 
+## [v1.2.1.0](https://github.com/isilria/education-leave-calculator/releases/tag/v1.2.1.0) · 2026-12-24
+
+○ 기간제 근로자 적정임금 적용(대상자 화면에서 무기/기간제 선택)
+
+## [v1.2.0.0](https://github.com/isilria/education-leave-calculator/releases/tag/v1.2.0.0) · 2026-12-24
+
+○ 기간제 근로자 적정임금 적용(대상자 화면에서 무기/기간제 선택)
+
+## [v1.1.2.0](https://github.com/isilria/education-leave-calculator/releases/tag/v1.1.2.0) · 2026-12-17
+
+○ 당직실무원의 병가 적용 로직 개선
+
+## [v1.1.1.0](https://github.com/isilria/education-leave-calculator/releases/tag/v1.1.1.0) · 2026-12-09
+
+사용성 개선
+
+## [v1.1.0.0](https://github.com/isilria/education-leave-calculator/releases/tag/v1.1.0.0) · 2026-11-30
+
+UI 개선
+
 ## [v1.0.4.0](https://github.com/isilria/education-leave-calculator/releases/tag/v1.0.4.0) · 2026-11-27
 
 ○ 매뉴얼　탑재
